@@ -1,6 +1,6 @@
 # Bella Pizza — Restaurant Website
-Showcase website I designed and built for my family's pizzeria in the Var, France.
-Live: https://pafilippi.github.io/bella-pizza-var/
+My first Showcase website I designed in 2022 and built for my family's pizzeria in the Var, France.
+Live: https://pafilippi.github.io/Bella-Pizza-Var/
 
 ## Features
 - Home page presenting the restaurant
