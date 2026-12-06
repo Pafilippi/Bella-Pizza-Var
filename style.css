@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Advent+Pro:wght@300&family=Dancing+Script&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Advent Pro', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+ul {
+    margin: 0;
+    padding: 0;
+}
+li {
+    list-style-type: none;
+}
+img {
+    max-width: 100%;
+    display: block;
+}
+h2 {
+    text-transform: uppercase;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 2em;
+}
+a {
+    text-decoration: none;
+    color: rgb(152, 12, 12);
+}
+
+/* ********************* NAVBAR ****************** */
+nav {
+    overflow: hidden;
+    background-color: rgba(250, 235, 215, 0.85); /* antiquewhite transparent, sans rendre le texte transparent */
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+header li {
+    float: right;
+    font-size: 1.2em;
+}
+header li a {
+    display: block;
+    text-align: center;
+    padding: 18px 16px;
+}
+#logo {
+    font-family: 'Dancing Script', cursive;
+    font-weight: bold;
+    float: left;
+}
+
+/* *************** IMAGE PRINCIPALE ********** */
+#imagePrincipale {
+    padding-top: 60px;
+    background: url(media/la-meme-adresse-depuis.jpg) no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 75vh;
+}
+h1 {
+    font-family: 'Dancing Script', cursive;
+    text-align: center;
+    color: #111657;
+    font-size: 6em;
+    margin-top: 50px;
+    margin-bottom: 0;
+    text-shadow: 4px 4px 1px rgb(0, 0, 0);
+}
+#premierTrait {
+    height: 4px;
+    width: 25%;
+    margin: 0 auto;
+    background-color: #111657;
+}
+h3 {
+    text-align: center;
+    color: #b1b6ff;
+    font-size: 3em;
+    margin-top: 180px;
+    text-shadow: 4px 4px 1px black;
+}
+
+/* ************* PRESENTATION *************** */
+#presentation {
+    background-color: antiquewhite;
+    padding: 10px 0 100px 0;
+}
+#textintro h2 {
+    font-size: 2.5em;
+}
+#textintro {
+    padding: 0 20%;
+    text-align: center;
+    font-size: 1.3em;
+}
+#prestations {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px 5%;
+}
+.imageprestations {
+    flex: 1 1 280px;
+    max-width: 400px;
+}
+.imageprestations h4 {
+    font-family: 'Dancing Script', cursive;
+    text-align: center;
+    font-size: 1.8em;
+    margin: 15px;
+    font-weight: 500;
+}
+.imageprestations img {
+    width: 100%;
+    aspect-ratio: 4 / 3;     /* les 3 images ont la même taille */
+    object-fit: cover;       /* recadre sans déformer */
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 5px 8px 15px 4px rgba(0, 0, 0, 0.81);
+    transition: opacity 0.55s ease-in-out, transform 0.55s ease-in-out;
+}
+.imageprestations img:hover {
+    opacity: 0.5;
+    transform: scale(1.05);
+}
+
+/* *************** TOURISME ************* */
+#tourisme {
+    background-color: rgb(143, 143, 143);
+    padding: 1px 5% 80px 5%;
+}
+#tourisme h2 {
+    padding-top: 60px;
+}
+#tourisme ul {
+    display: flex;
+    flex-direction: column;
+    gap: 65px;
+    margin-top: 40px;
+}
+#tourisme li {
+    position: relative;
+    height: 226px;
+    width: 55%;
+    max-width: 550px;
+    background-color: #5a5a5a;           /* couleur de secours si l'image manque */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 6px 6px 28px -1px rgb(0, 0, 0);
+}
+#tomate {
+    background-image: url(media/pexels-engin-akyurt-1552635.jpg);
+}
+#creme {
+    background-image: url(media/pexels-eneida-nieves-905847.jpg);
+}
+#corse {
+    background-image: url(media/pexels-julia-filirovska-8250693.jpg);
+}
+#fume {
+    background-image: url(media/ca-creative-kC9KUtSiflw-unsplash.jpg);
+}
+/* une carte à gauche, une à droite */
+#creme, #fume {
+    align-self: flex-end;
+}
+#tourisme p {
+    position: absolute;
+    top: 50px;
+    right: -120px;
+    margin: 0;
+    width: 235px;
+    padding: 12px 0;
+    background-color: aquamarine;
+    font-size: 1.5em;
+    text-align: center;
+    box-shadow: 4px 4px 0 1px rgb(63, 63, 63);
+}
+#creme p, #fume p {
+    right: auto;
+    left: -120px;
+    background-color: rebeccapurple;
+    color: white;
+}
+
+/* ************* FOOTER ************ */
+footer {
+    background-color: darksalmon;
+    color: antiquewhite;
+    padding: 20px 0 10px 0;
+    text-align: center;
+}
+form {
+    margin: 0 auto;
+    max-width: 900px;
+}
+input, textarea, button {
+    border: none;
+    width: 55%;
+    padding: 15px 10px;
+    margin: 1px 0;
+    font-size: 1.2em;
+    font-family: 'Advent Pro', sans-serif;
+    border-radius: 8px;
+}
+textarea {
+    height: 120px;
+    min-width: 300px;
+}
+button {
+    font-size: 1.5em;
+    background-color: antiquewhite;
+    transition: 0.3s ease-in-out;
+}
+button:hover {
+    background-color: crimson;
+    color: white;
+    cursor: pointer;
+}
+#deuxiemetrait {
+    height: 1px;
+    width: 50%;
+    background-color: antiquewhite;
+    margin: 60px auto;
+}
+#icons a {
+    color: antiquewhite;
+    font-size: 1.6em;
+    margin: 10px;
+}
+
+/* ************* MOBILE ************ */
+@media (max-width: 800px) {
+    h1 { font-size: 3.5em; }
+    h3 { font-size: 2em; margin-top: 100px; }
+    #textintro { padding: 0 6%; }
+    #imagePrincipale { background-attachment: scroll; } /* "fixed" bug sur iPhone */
+    #tourisme li { width: 100%; max-width: none; }
+    #tourisme p,
+    #creme p, #fume p {
+        left: 50%;
+        right: auto;
+        top: auto;
+        bottom: 15px;
+        transform: translateX(-50%);
+    }
+    input, textarea, button { width: 90%; min-width: 0; }
+}
